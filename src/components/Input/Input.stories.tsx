@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import React from 'react'
+import type React from 'react'
 import { useForm } from 'react-hook-form'
 
 import Input from './Input'

@@ -1,5 +1,5 @@
 import { MagnifyingGlassIcon } from '@heroicons/react/24/solid'
-import React, { memo } from 'react'
+import { memo } from 'react'
 
 const Search = memo(() => {
   return (

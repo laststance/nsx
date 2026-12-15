@@ -1,5 +1,5 @@
 import { waitFor } from '@testing-library/dom'
-import React, { useState, useLayoutEffect } from 'react'
+import { useState, useLayoutEffect } from 'react'
 
 import TestRenderer from '../../lib/TestRenderer'
 

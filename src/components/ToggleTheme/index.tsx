@@ -1,5 +1,6 @@
 import clsx from 'clsx'
-import React, { memo, useEffect, useRef, useState } from 'react'
+import type React from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 
 import type { Theme } from '../../redux/themeSlice'
 

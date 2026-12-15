@@ -1,5 +1,6 @@
 import { ArrowRightOnRectangleIcon } from '@heroicons/react/24/outline'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 import type { NavigateFunction } from 'react-router'
 import { useNavigate } from 'react-router'
 

@@ -1,6 +1,7 @@
 import { ExclamationCircleIcon } from '@heroicons/react/24/solid'
 import clsx from 'clsx'
-import React, { memo } from 'react'
+import { memo } from 'react'
+import type React from 'react'
 import type { TextareaHTMLAttributes } from 'react'
 
 import type { ReactHookFormParams } from '../Input/Input'

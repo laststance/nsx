@@ -1,5 +1,4 @@
 import { waitFor, getByRole } from '@testing-library/dom'
-import React from 'react'
 
 import { sleep } from '../../../lib/sleep'
 import TestRenderer from '../../lib/TestRenderer'

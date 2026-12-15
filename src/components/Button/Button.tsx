@@ -1,6 +1,7 @@
 import clsx from 'clsx'
 import type { ButtonHTMLAttributes } from 'react'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import Spinner from '../Spinner/Spinner'
 

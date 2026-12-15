@@ -1,6 +1,7 @@
 import * as Sentry from '@sentry/react'
 import type { ErrorInfo, ReactNode } from 'react'
-import React, { Component } from 'react'
+import type React from 'react'
+import { Component } from 'react'
 
 interface Props {
   children?: ReactNode

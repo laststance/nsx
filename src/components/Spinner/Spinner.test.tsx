@@ -1,5 +1,3 @@
-import React from 'react'
-
 import TestRenderer from '../../lib/TestRenderer'
 
 import Spinner from './Spinner'

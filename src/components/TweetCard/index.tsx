@@ -1,5 +1,6 @@
 import { X, Languages, Share } from 'lucide-react'
-import React, { useState, type ComponentProps } from 'react'
+import type React from 'react'
+import { useState, type ComponentProps } from 'react'
 
 import {
   useTranslateTextMutation,

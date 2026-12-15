@@ -1,5 +1,6 @@
 import { zodResolver } from '@hookform/resolvers/zod'
-import React, { memo, useState, useEffect } from 'react'
+import type React from 'react'
+import { memo, useState, useEffect } from 'react'
 import { useForm } from 'react-hook-form'
 import type { FieldValues } from 'react-hook-form'
 import { useSelector } from 'react-redux'

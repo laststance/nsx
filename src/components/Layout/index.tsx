@@ -1,5 +1,5 @@
 import type { DetailedHTMLProps, HTMLAttributes } from 'react'
-import React, { memo } from 'react'
+import { memo } from 'react'
 
 import { concatSelecor } from '@/src/lib/concatSelecor'
 
