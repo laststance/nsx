@@ -1,5 +1,6 @@
 import { HomeIcon } from '@heroicons/react/24/outline'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 import { Link } from 'react-router'
 
 import { onCloseHander } from './onCloseHander'

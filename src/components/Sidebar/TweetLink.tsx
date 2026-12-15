@@ -1,5 +1,5 @@
 import { Bird } from 'lucide-react'
-import React from 'react'
+import type React from 'react'
 import { Link } from 'react-router'
 
 import { onCloseHander } from './onCloseHander'

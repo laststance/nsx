@@ -1,7 +1,8 @@
 import type { SerializedError } from '@reduxjs/toolkit'
 import type { FetchBaseQueryError } from '@reduxjs/toolkit/query'
 import * as Sentry from '@sentry/react'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import { ErrorBoundaryFallbackComponent } from '@/src/components/ErrorBoundary'
 import { useIsomorphicEffect } from '@/src/hooks/useIsomorphicEffect'

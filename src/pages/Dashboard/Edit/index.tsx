@@ -1,5 +1,6 @@
 import { zodResolver } from '@hookform/resolvers/zod'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 import { useForm } from 'react-hook-form'
 import { useParams, useNavigate } from 'react-router'
 

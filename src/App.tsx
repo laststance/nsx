@@ -1,4 +1,4 @@
-import React, { Suspense, memo } from 'react'
+import { Suspense, memo } from 'react'
 import { Provider as ReduxStoreProvider } from 'react-redux'
 import { BrowserRouter } from 'react-router'
 import { persistStore } from 'redux-persist'

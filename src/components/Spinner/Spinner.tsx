@@ -1,5 +1,6 @@
 import clsx from 'clsx'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 const sizes = {
   lg: 'h-16 w-16',

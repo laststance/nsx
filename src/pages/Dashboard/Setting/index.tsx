@@ -6,7 +6,8 @@ import {
   UsersIcon,
 } from '@heroicons/react/24/solid'
 import clsx from 'clsx'
-import React, { memo } from 'react'
+import { memo } from 'react'
+import type React from 'react'
 import type { ComponentProps } from 'react'
 import { Link, Routes, Route, Outlet, useLocation } from 'react-router'
 

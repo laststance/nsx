@@ -1,5 +1,6 @@
 import type { PropsWithChildren } from 'react'
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 const SnackBarContainer: React.FC<PropsWithChildren> = memo(({ children }) => {
   return (

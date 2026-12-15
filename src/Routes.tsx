@@ -1,4 +1,4 @@
-import React, { memo } from 'react'
+import { memo } from 'react'
 import { Routes as ReactRouterRoutes, Route } from 'react-router'
 
 import { Tweet } from '@/src/pages/Dashboard/Tweet'

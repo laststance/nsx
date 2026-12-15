@@ -1,4 +1,5 @@
-import React, { memo } from 'react'
+import type React from 'react'
+import { memo } from 'react'
 
 import Loading from '@/src/components/Loading'
 import ButtonGroup from '@/src/components/Pagination/ButtonGroup'
