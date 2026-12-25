@@ -199,7 +199,7 @@ importers:
         version: 2.2.0(react@19.3.1)
       '@hookform/resolvers':
         specifier: ^7.0.24
-        version: 7.0.26(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.4.2(@typescript/typescript6@6.0.2))(zod@4.6.7)
+        version: 7.0.25(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.4.2(@typescript/typescript6@6.0.2))(zod@4.6.7)
       '@prisma/adapter-mariadb':
         specifier: 7.10.1
         version: 7.10.1
@@ -262,7 +262,7 @@ importers:
         version: 3.27.0(@types/node@26.6.12)
       openai:
         specifier: ^7.80.0
-        version: 7.82.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7)
+        version: 7.81.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7)
       pino:
         specifier: 10.4.0
         version: 10.4.0
@@ -472,8 +472,8 @@ importers:
         specifier: ^7.1.1
         version: 7.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)
       eslint-plugin-storybook:
-        specifier: 11.0.7
-        version: 11.0.7(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@7.1.2)
+        specifier: 11.1.0
+        version: 11.1.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@7.1.2)
       husky:
         specifier: ^9.1.7
         version: 9.1.7
@@ -750,7 +750,7 @@ importers:
         version: 3.27.0(@types/node@26.6.12)
       openai:
         specifier: ^7.80.0
-        version: 7.82.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7)
+        version: 7.81.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7)
       pino:
         specifier: 10.4.0
         version: 10.4.0
@@ -1236,8 +1236,8 @@ packages:
     peerDependencies:
       react: ^19.2.1
 
-  '@hookform/resolvers@7.0.26':
-    resolution: {integrity: sha512-vPU1hFNXVy3/5BVYpfSy2qyk0bbH+riBT5aDUcFBkaHpvcwjoLYkX+CGBgPEni4v1j1ARVBvquXRxHZd1twlFw==}
+  '@hookform/resolvers@7.0.25':
+    resolution: {integrity: sha512-sC3RennrJRsos764wuWyEV59mgXaiGJHuBJmjqtjT8wEFsdBucNA9LGDzzjM5v61hSD5MfOGrPhuucZ5U53lnA==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -4737,8 +4737,8 @@ packages:
     resolution: {integrity: sha512-DNPHFGCA0/hZIsfODbeLZqaGY/+q3vgtshF85r+YWDNCQ2apd9PNs/zL6ttKm0nD1IFwvxyg3YOTI7FHl4unrw==}
     engines: {node: '>=0.10.0'}
 
-  eslint-plugin-storybook@11.0.7:
-    resolution: {integrity: sha512-js2DoEQcam320cERayzMyWvFtaYr+ypHydLSltYGqzR0IiF0jf245/S9yReq+SBEvN/MCIuas957KUmcnf7IAw==}
+  eslint-plugin-storybook@11.1.0:
+    resolution: {integrity: sha512-J/6IxUJ/qQa0x7nthmJhzVHZbpWxhY+2/RDcN+mhT7yUAx6j6Z9k5BEExKTKSvkbw7NZ858LNBqRWBsSxe60kw==}
     peerDependencies:
       eslint: '>=8'
 
@@ -6366,8 +6366,8 @@ packages:
     resolution: {integrity: sha512-7x81NCL719oNbsq/3mh+hVrAWmFuEYUqrq/Iw3kUzH8ReypT9QQ0BLoJS7/G9k6N81XjW4qHWtjWwe/9eLy1EQ==}
     engines: {node: '>=12'}
 
-  openai@7.82.0:
-    resolution: {integrity: sha512-52uEk4JHJ7TVb9+JvnKzv4sTjfODAd+mCXlmsdckQBgPqdkDiTPzIjKU5XwnLRHF8iJmvsAxj5MQnB6Ii5yKQg==}
+  openai@7.81.0:
+    resolution: {integrity: sha512-rctniRK4fzOiFhx5Gr8BncmeUOyeSdh6r4nF+yyGO9QSJnVv7eQjOlPhdB/srJ+89cu8W/OxOCYbQvUydsEhlw==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -8692,7 +8692,7 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@hookform/resolvers@7.0.26(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.4.2(@typescript/typescript6@6.0.2))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.25(@standard-schema/spec@1.1.0)(ajv-formats@3.0.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(valibot@1.4.2(@typescript/typescript6@6.0.2))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
@@ -12192,7 +12192,7 @@ snapshots:
       natural-compare: 1.4.0
       requireindex: 1.2.0
 
-  eslint-plugin-storybook@11.0.7(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@7.1.2):
+  eslint-plugin-storybook@11.1.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@7.1.2):
     dependencies:
       '@typescript-eslint/types': 8.77.0
       '@typescript-eslint/utils': 8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@5.5.0))(supports-color@5.5.0)(typescript@7.1.2)
@@ -14224,7 +14224,7 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@7.82.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7):
+  openai@7.81.0(undici@8.14.1)(ws@8.23.4)(zod@4.6.7):
     optionalDependencies:
       undici: 8.14.1
       ws: 8.23.4
